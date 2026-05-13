@@ -4,8 +4,8 @@ const Products = [
       id: 1,
       category: "book",
       image: "./his.jpeg",
-      title: "Atomic Habits",
-      description: "Best self improvement book for daily habits.",
+      title: "History",
+      description: "A Brief History Of The Present.",
       price: 399,
       qty:1
     },
